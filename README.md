@@ -1,0 +1,1 @@
+g++ main.cpp editor/editor.cpp window/window.cpp -lole32 -lshlwapi -o main
